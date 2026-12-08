@@ -20,9 +20,9 @@ Make a three js animation where yonkers stands up as a big mech (cool stand up m
 
 ## Side-by-side output
 
-[![Yonkers Mech Stomps New York — play on EvalCases](https://files.evalcases.com/cases/yonkers-mech-stomps-new-york/video-1-poster-5c704da713fe.jpg)](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
+[![Yonkers Mech Stomps New York — watch on EvalCases](https://files.evalcases.com/cases/yonkers-mech-stomps-new-york/video-1-poster-5c704da713fe.jpg)](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york) · [Video file](https://files.evalcases.com/cases/yonkers-mech-stomps-new-york/video-1-1890a8501e34.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
 
 ## What the author said
 

@@ -14,9 +14,9 @@ A 3D model built and animated inside Blender, decent overall but with a lot left
 
 ## Output
 
-[![Blender Modelling and Motion Test — play on EvalCases](https://files.evalcases.com/cases/astra-blender-modelling-motion-test/video-1-poster-5b3a5421c7b0.jpg)](https://www.evalcases.com/cases/astra-blender-modelling-motion-test)
+[![Blender Modelling and Motion Test — watch on EvalCases](https://files.evalcases.com/cases/astra-blender-modelling-motion-test/video-1-poster-5b3a5421c7b0.jpg)](https://www.evalcases.com/cases/astra-blender-modelling-motion-test)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-blender-modelling-motion-test) · [Video file](https://files.evalcases.com/cases/astra-blender-modelling-motion-test/video-1-397adf0f0ca6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-blender-modelling-motion-test)
 
 **Note:** Via @AmirMushich on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

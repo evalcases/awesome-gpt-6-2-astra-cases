@@ -13,9 +13,9 @@ A short explainer video the model made about how it built a full replica of Sing
 
 ## Output
 
-[![Singapore Replica Explainer — play on EvalCases](https://files.evalcases.com/cases/astra-singapore-replica-explainer/video-1-poster-418c463478bf.jpg)](https://www.evalcases.com/cases/astra-singapore-replica-explainer)
+[![Singapore Replica Explainer — watch on EvalCases](https://files.evalcases.com/cases/astra-singapore-replica-explainer/video-1-poster-418c463478bf.jpg)](https://www.evalcases.com/cases/astra-singapore-replica-explainer)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-singapore-replica-explainer) · [Video file](https://files.evalcases.com/cases/astra-singapore-replica-explainer/video-1-d73b0a093402.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-singapore-replica-explainer)
 
 **Note:** Via @gabrielchua on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

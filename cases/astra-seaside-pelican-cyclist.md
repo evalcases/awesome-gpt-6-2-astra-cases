@@ -14,9 +14,9 @@ A photorealistic pelican riding a bicycle by the sea, built with Three.js, raw W
 
 ## Output
 
-[![Seaside Pelican Cyclist — play on EvalCases](https://files.evalcases.com/cases/astra-seaside-pelican-cyclist/video-1-poster-43eb711a9d38.jpg)](https://www.evalcases.com/cases/astra-seaside-pelican-cyclist)
+[![Seaside Pelican Cyclist — watch on EvalCases](https://files.evalcases.com/cases/astra-seaside-pelican-cyclist/video-1-poster-43eb711a9d38.jpg)](https://www.evalcases.com/cases/astra-seaside-pelican-cyclist)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-seaside-pelican-cyclist) · [Video file](https://files.evalcases.com/cases/astra-seaside-pelican-cyclist/video-1-830054c8b487.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-seaside-pelican-cyclist)
 
 **Note:** Via @Yuziyyaa on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

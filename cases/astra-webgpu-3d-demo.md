@@ -14,9 +14,9 @@ A browser-run WebGPU 3D graphics demo, guided by an image reference.
 
 ## Output
 
-[![WebGPU 3D Demo — play on EvalCases](https://files.evalcases.com/cases/astra-webgpu-3d-demo/video-1-poster-50e4b40fc1c0.jpg)](https://www.evalcases.com/cases/astra-webgpu-3d-demo)
+[![WebGPU 3D Demo — watch on EvalCases](https://files.evalcases.com/cases/astra-webgpu-3d-demo/video-1-poster-50e4b40fc1c0.jpg)](https://www.evalcases.com/cases/astra-webgpu-3d-demo)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-webgpu-3d-demo) · [Video file](https://files.evalcases.com/cases/astra-webgpu-3d-demo/video-1-04c23db8d5c8.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-webgpu-3d-demo)
 
 **Note:** Via @pvncher on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

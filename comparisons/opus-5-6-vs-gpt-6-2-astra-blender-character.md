@@ -14,9 +14,9 @@ The same prompt and the same reference image in Blender. Claude Opus 5.6 is on t
 
 ## Side-by-side output
 
-[![Blender Character from One Reference: Opus 5.6 vs GPT-6.2 Astra — play on EvalCases](https://files.evalcases.com/cases/opus-5-6-vs-gpt-6-2-astra-blender-character/x-image-11fc623a8b35.jpg)](https://www.evalcases.com/cases/opus-5-6-vs-gpt-6-2-astra-blender-character)
+[![Blender Character from One Reference: Opus 5.6 vs GPT-6.2 Astra — watch on EvalCases](https://files.evalcases.com/cases/opus-5-6-vs-gpt-6-2-astra-blender-character/x-image-11fc623a8b35.jpg)](https://www.evalcases.com/cases/opus-5-6-vs-gpt-6-2-astra-blender-character)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/opus-5-6-vs-gpt-6-2-astra-blender-character) · [Video file](https://files.evalcases.com/cases/opus-5-6-vs-gpt-6-2-astra-blender-character/x-video-7d112ae44ffa.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/opus-5-6-vs-gpt-6-2-astra-blender-character)
 
 ## What the author said
 

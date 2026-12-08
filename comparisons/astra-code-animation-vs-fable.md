@@ -13,9 +13,9 @@ A pure front-end code animation, compared side by side with Fable 5.5's take.
 
 ## Side-by-side output
 
-[![Code Animation vs Fable 5.5 — play on EvalCases](https://files.evalcases.com/cases/astra-code-animation-vs-fable/video-1-poster-50324050a8a3.jpg)](https://www.evalcases.com/cases/astra-code-animation-vs-fable)
+[![Code Animation vs Fable 5.5 — watch on EvalCases](https://files.evalcases.com/cases/astra-code-animation-vs-fable/video-1-poster-50324050a8a3.jpg)](https://www.evalcases.com/cases/astra-code-animation-vs-fable)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-code-animation-vs-fable) · [Video file](https://files.evalcases.com/cases/astra-code-animation-vs-fable/video-1-7c6504ee6dc4.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-code-animation-vs-fable)
 
 ## What the author said
 

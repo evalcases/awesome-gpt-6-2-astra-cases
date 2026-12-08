@@ -13,9 +13,9 @@ A playable GTA-style city with missions, neon-lit wet streets and drift handling
 
 ## Side-by-side output
 
-[![GTA-Style Open World — play on EvalCases](https://files.evalcases.com/cases/astra-gta-style-open-world/video-1-poster-ba10e5774855.jpg)](https://www.evalcases.com/cases/astra-gta-style-open-world)
+[![GTA-Style Open World — watch on EvalCases](https://files.evalcases.com/cases/astra-gta-style-open-world/video-1-poster-ba10e5774855.jpg)](https://www.evalcases.com/cases/astra-gta-style-open-world)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-gta-style-open-world) · [Video file](https://files.evalcases.com/cases/astra-gta-style-open-world/video-1-e17a16d647e2.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-gta-style-open-world)
 
 ## What the author said
 

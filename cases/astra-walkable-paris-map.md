@@ -13,9 +13,9 @@ A 1:1 walkable, drivable 3D map of Paris with traffic, buses, pedestrians, bikes
 
 ## Output
 
-[![Walkable 3D Paris — play on EvalCases](https://files.evalcases.com/cases/astra-walkable-paris-map/video-1-poster-8b311fdcb083.jpg)](https://www.evalcases.com/cases/astra-walkable-paris-map)
+[![Walkable 3D Paris — watch on EvalCases](https://files.evalcases.com/cases/astra-walkable-paris-map/video-1-poster-8b311fdcb083.jpg)](https://www.evalcases.com/cases/astra-walkable-paris-map)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-walkable-paris-map) · [Video file](https://files.evalcases.com/cases/astra-walkable-paris-map/video-1-b4a6accb4026.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-walkable-paris-map)
 
 **Note:** Via @Dimillian on X. Mix of authored assets and procedural landmass and textures. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

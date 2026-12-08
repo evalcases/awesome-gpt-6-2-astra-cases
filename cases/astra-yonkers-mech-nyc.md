@@ -20,9 +20,9 @@ Make a three js animation where yonkers stands up as a big mech (cool stand up m
 
 ## Output
 
-[![Yonkers Mech Stomps NYC — play on EvalCases](https://files.evalcases.com/cases/astra-yonkers-mech-nyc/video-1-poster-7115530b7336.jpg)](https://www.evalcases.com/cases/astra-yonkers-mech-nyc)
+[![Yonkers Mech Stomps NYC — watch on EvalCases](https://files.evalcases.com/cases/astra-yonkers-mech-nyc/video-1-poster-7115530b7336.jpg)](https://www.evalcases.com/cases/astra-yonkers-mech-nyc)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-yonkers-mech-nyc) · [Video file](https://files.evalcases.com/cases/astra-yonkers-mech-nyc/video-1-1cb66caa0eb0.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-yonkers-mech-nyc)
 
 **Note:** Via @simonw on X. Video shows GPT-6.2 Astra and GPT-6.2 Sol outputs. Write-up: https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/ Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

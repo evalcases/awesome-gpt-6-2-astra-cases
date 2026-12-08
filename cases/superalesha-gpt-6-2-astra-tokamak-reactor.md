@@ -14,9 +14,9 @@
 
 ## Output
 
-[![GPT-6.2 Astra Interactive Tokamak Fusion Reactor — play on EvalCases](https://files.evalcases.com/cases/superalesha-gpt-6-2-astra-tokamak-reactor/x-image-4b0e74af23b8.jpg)](https://www.evalcases.com/cases/superalesha-gpt-6-2-astra-tokamak-reactor)
+[![GPT-6.2 Astra Interactive Tokamak Fusion Reactor — watch on EvalCases](https://files.evalcases.com/cases/superalesha-gpt-6-2-astra-tokamak-reactor/x-image-4b0e74af23b8.jpg)](https://www.evalcases.com/cases/superalesha-gpt-6-2-astra-tokamak-reactor)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/superalesha-gpt-6-2-astra-tokamak-reactor) · [Video file](https://files.evalcases.com/cases/superalesha-gpt-6-2-astra-tokamak-reactor/x-video-311e6ca78d03.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/superalesha-gpt-6-2-astra-tokamak-reactor)
 
 **Note:** Author used Factory with GPT-6.2-Astra at the xhigh tier. Live demo: https://bench-portal.pages.dev/games/tokamak-fusion-astra/
 

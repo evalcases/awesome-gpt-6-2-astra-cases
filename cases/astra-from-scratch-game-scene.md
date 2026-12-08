@@ -13,9 +13,9 @@ A game scene where every asset was created from scratch in code, polished enough
 
 ## Output
 
-[![From-Scratch Game Scene — play on EvalCases](https://files.evalcases.com/cases/astra-from-scratch-game-scene/video-1-poster-bd6df4df0199.jpg)](https://www.evalcases.com/cases/astra-from-scratch-game-scene)
+[![From-Scratch Game Scene — watch on EvalCases](https://files.evalcases.com/cases/astra-from-scratch-game-scene/video-1-poster-bd6df4df0199.jpg)](https://www.evalcases.com/cases/astra-from-scratch-game-scene)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-from-scratch-game-scene) · [Video file](https://files.evalcases.com/cases/astra-from-scratch-game-scene/video-1-1bab17500699.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-from-scratch-game-scene)
 
 **Note:** Via @TokenGremlin on X. Early-access output. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

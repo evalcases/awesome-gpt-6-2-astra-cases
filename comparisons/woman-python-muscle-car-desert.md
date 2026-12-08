@@ -19,9 +19,9 @@ a woman, a python, a muscle car in the desert
 
 ## Side-by-side output
 
-[![Woman, Python, and Muscle Car in the Desert — play on EvalCases](https://files.evalcases.com/cases/woman-python-muscle-car-desert/video-1-poster-9c74ef2b7cf7.jpg)](https://www.evalcases.com/cases/woman-python-muscle-car-desert)
+[![Woman, Python, and Muscle Car in the Desert — watch on EvalCases](https://files.evalcases.com/cases/woman-python-muscle-car-desert/video-1-poster-9c74ef2b7cf7.jpg)](https://www.evalcases.com/cases/woman-python-muscle-car-desert)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/woman-python-muscle-car-desert) · [Video file](https://files.evalcases.com/cases/woman-python-muscle-car-desert/video-1-KoJGhyP7emB-W3o7.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/woman-python-muscle-car-desert)
 
 ---
 [Original post](https://x.com/kinderlayer/status/2126284919680663564) by @kinderlayer · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/woman-python-muscle-car-desert)

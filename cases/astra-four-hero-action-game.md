@@ -14,9 +14,9 @@ An action game prototype with four hero models, animations and combat effects, b
 
 ## Output
 
-[![Four-Hero Action Game — play on EvalCases](https://files.evalcases.com/cases/astra-four-hero-action-game/video-1-poster-c3c0d654c7c9.jpg)](https://www.evalcases.com/cases/astra-four-hero-action-game)
+[![Four-Hero Action Game — watch on EvalCases](https://files.evalcases.com/cases/astra-four-hero-action-game/video-1-poster-c3c0d654c7c9.jpg)](https://www.evalcases.com/cases/astra-four-hero-action-game)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-four-hero-action-game) · [Video file](https://files.evalcases.com/cases/astra-four-hero-action-game/video-1-1368c2ff0e32.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-four-hero-action-game)
 
 **Note:** Via @vib3coded on X. Hero models were made with Tripo via Agentic Canvas. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

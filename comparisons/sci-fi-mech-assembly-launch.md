@@ -14,9 +14,9 @@ A cinematic Three.js sci-fi mech that assembles itself, powers up and launches i
 
 ## Side-by-side output
 
-[![Sci-Fi Mech Assembly and Launch — play on EvalCases](https://files.evalcases.com/cases/sci-fi-mech-assembly-launch/video-1-poster-4fd278c5ec62.jpg)](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch)
+[![Sci-Fi Mech Assembly and Launch — watch on EvalCases](https://files.evalcases.com/cases/sci-fi-mech-assembly-launch/video-1-poster-4fd278c5ec62.jpg)](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch) · [Video file](https://files.evalcases.com/cases/sci-fi-mech-assembly-launch/video-1-d4d630036efa.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch)
 
 ## What the author said
 

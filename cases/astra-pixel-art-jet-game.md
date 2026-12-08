@@ -13,9 +13,9 @@ A single-file pixel-art jet game with afterburners, barrel rolls, a cockpit view
 
 ## Output
 
-[![Pixel Art Jet Game — play on EvalCases](https://files.evalcases.com/cases/astra-pixel-art-jet-game/video-1-poster-224c1b245433.jpg)](https://www.evalcases.com/cases/astra-pixel-art-jet-game)
+[![Pixel Art Jet Game — watch on EvalCases](https://files.evalcases.com/cases/astra-pixel-art-jet-game/video-1-poster-224c1b245433.jpg)](https://www.evalcases.com/cases/astra-pixel-art-jet-game)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-pixel-art-jet-game) · [Video file](https://files.evalcases.com/cases/astra-pixel-art-jet-game/video-1-f9eb09239c53.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-pixel-art-jet-game)
 
 **Note:** Via @vib3coded on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

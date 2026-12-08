@@ -13,9 +13,9 @@ A 3D Chrome Dino game with ragdoll physics and real crashes, built in 23 minutes
 
 ## Side-by-side output
 
-[![3D Chrome Dino — play on EvalCases](https://files.evalcases.com/cases/astra-3d-chrome-dino/video-1-poster-69870fbb2153.jpg)](https://www.evalcases.com/cases/astra-3d-chrome-dino)
+[![3D Chrome Dino — watch on EvalCases](https://files.evalcases.com/cases/astra-3d-chrome-dino/video-1-poster-69870fbb2153.jpg)](https://www.evalcases.com/cases/astra-3d-chrome-dino)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-3d-chrome-dino) · [Video file](https://files.evalcases.com/cases/astra-3d-chrome-dino/video-1-d6a0b38a1136.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-3d-chrome-dino)
 
 ## What the author said
 

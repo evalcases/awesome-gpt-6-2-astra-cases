@@ -13,13 +13,13 @@ A Gaussian-splat snowy village scene at night with falling snow and lit cabins �
 
 ## Side-by-side output
 
-[![Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra — play on EvalCases](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-1-poster-577ca9af340c.jpg)](https://www.evalcases.com/cases/gaussian-splat-snow-village)
+[![Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra — watch on EvalCases](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-1-poster-577ca9af340c.jpg)](https://www.evalcases.com/cases/gaussian-splat-snow-village)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/gaussian-splat-snow-village) · [Video file](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-1-a30334442d1c.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gaussian-splat-snow-village)
 
-[![Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra — play on EvalCases](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-2-poster-ac731e6a1ae0.jpg)](https://www.evalcases.com/cases/gaussian-splat-snow-village)
+[![Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra — watch on EvalCases](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-2-poster-ac731e6a1ae0.jpg)](https://www.evalcases.com/cases/gaussian-splat-snow-village)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/gaussian-splat-snow-village) · [Video file](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-2-086ad5a2b74d.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gaussian-splat-snow-village)
 
 ## What the author said
 

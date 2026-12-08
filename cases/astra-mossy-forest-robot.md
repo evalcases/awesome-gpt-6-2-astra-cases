@@ -13,9 +13,9 @@ An anime-style animation of a moss-covered robot resting in a sunlit forest, mad
 
 ## Output
 
-[![Mossy Robot in the Forest — play on EvalCases](https://files.evalcases.com/cases/astra-mossy-forest-robot/video-1-poster-21f43f9ed9cc.jpg)](https://www.evalcases.com/cases/astra-mossy-forest-robot)
+[![Mossy Robot in the Forest — watch on EvalCases](https://files.evalcases.com/cases/astra-mossy-forest-robot/video-1-poster-21f43f9ed9cc.jpg)](https://www.evalcases.com/cases/astra-mossy-forest-robot)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-mossy-forest-robot) · [Video file](https://files.evalcases.com/cases/astra-mossy-forest-robot/video-1-6bd8484d98f4.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-mossy-forest-robot)
 
 **Note:** Via @TokenGremlin on X. The creator notes the model made the video itself. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

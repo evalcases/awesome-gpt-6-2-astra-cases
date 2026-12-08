@@ -13,9 +13,9 @@ A glass pool 3D scene built in 1 h 21 m for $5.07, against Fable 5.2's $57.87 on
 
 ## Side-by-side output
 
-[![Glass Pool — play on EvalCases](https://files.evalcases.com/cases/astra-glass-pool/video-1-poster-1fbab90de98a.jpg)](https://www.evalcases.com/cases/astra-glass-pool)
+[![Glass Pool — watch on EvalCases](https://files.evalcases.com/cases/astra-glass-pool/video-1-poster-1fbab90de98a.jpg)](https://www.evalcases.com/cases/astra-glass-pool)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-glass-pool) · [Video file](https://files.evalcases.com/cases/astra-glass-pool/video-1-f54e4bbf657d.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-glass-pool)
 
 ## What the author said
 

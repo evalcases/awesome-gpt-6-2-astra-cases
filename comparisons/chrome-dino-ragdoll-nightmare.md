@@ -13,9 +13,9 @@ A 3D Chrome Dino game with ragdoll physics and real crashes, built by GPT-6.2 As
 
 ## Side-by-side output
 
-[![3D Chrome Dino with Ragdoll Crashes — play on EvalCases](https://files.evalcases.com/cases/chrome-dino-ragdoll-nightmare/video-1-poster-afcb4c84030c.jpg)](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare)
+[![3D Chrome Dino with Ragdoll Crashes — watch on EvalCases](https://files.evalcases.com/cases/chrome-dino-ragdoll-nightmare/video-1-poster-afcb4c84030c.jpg)](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare) · [Video file](https://files.evalcases.com/cases/chrome-dino-ragdoll-nightmare/video-1-9750e48cc454.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare)
 
 ## What the author said
 

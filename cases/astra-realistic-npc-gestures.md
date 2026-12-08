@@ -20,9 +20,9 @@ The NPC in this sequence feels fake. Please make him do realistic gestures that 
 
 ## Output
 
-[![Realistic NPC Gestures — play on EvalCases](https://files.evalcases.com/cases/astra-realistic-npc-gestures/video-1-poster-f1d51d981cb2.jpg)](https://www.evalcases.com/cases/astra-realistic-npc-gestures)
+[![Realistic NPC Gestures — watch on EvalCases](https://files.evalcases.com/cases/astra-realistic-npc-gestures/video-1-poster-f1d51d981cb2.jpg)](https://www.evalcases.com/cases/astra-realistic-npc-gestures)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-realistic-npc-gestures) · [Video file](https://files.evalcases.com/cases/astra-realistic-npc-gestures/video-1-a5f6e7f55faa.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-realistic-npc-gestures)
 
 **Note:** Via @MrCollison on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

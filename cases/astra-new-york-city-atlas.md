@@ -14,6 +14,8 @@ An explorable 3D New York atlas built with Blender, from a Manhattan chess works
 
 ## Output
 
+[![New York City Atlas](https://files.evalcases.com/cases/astra-new-york-city-atlas/cover-15cd172a0319.jpg)](https://www.evalcases.com/cases/astra-new-york-city-atlas)
+
 [Output link](https://new-york-atlas.vercel.app/)
 
 **Note:** Via @DeryaTR_ on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).

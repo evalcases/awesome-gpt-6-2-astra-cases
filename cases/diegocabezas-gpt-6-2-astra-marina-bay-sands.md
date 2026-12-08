@@ -21,9 +21,9 @@ for water physics and sun reflection you can get inspiration from: https://t.co/
 
 ## Output
 
-[![GPT-6.2 Astra Marina Bay Sands Infinity-Pool Diorama — play on EvalCases](https://files.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands/x-image-6802e19a1087.jpg)](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands)
+[![GPT-6.2 Astra Marina Bay Sands Infinity-Pool Diorama — watch on EvalCases](https://files.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands/x-image-6802e19a1087.jpg)](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands) · [Video file](https://files.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands/x-video-4e90c9c06fd7.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands)
 
 **Note:** 作者写了 GPT-6.2-Astra Ultra 档位。
 

@@ -14,9 +14,9 @@ A highly detailed, lifelike animated peacock drawn entirely in SVG.
 
 ## Output
 
-[![SVG Peacock — play on EvalCases](https://files.evalcases.com/cases/astra-svg-peacock/video-1-poster-eaa8261ff39c.jpg)](https://www.evalcases.com/cases/astra-svg-peacock)
+[![SVG Peacock — watch on EvalCases](https://files.evalcases.com/cases/astra-svg-peacock/video-1-poster-eaa8261ff39c.jpg)](https://www.evalcases.com/cases/astra-svg-peacock)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-svg-peacock) · [Video file](https://files.evalcases.com/cases/astra-svg-peacock/video-1-74d07b1d9bde.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-svg-peacock)
 
 **Note:** Via @petergostev on X. The creator says no other model, including Fable, came close on precision and detail. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

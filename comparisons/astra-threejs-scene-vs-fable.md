@@ -14,9 +14,9 @@ A Three.js scene built over 5 h 34 m of compute, compared with Fable 5.2 on the 
 
 ## Side-by-side output
 
-[![Three.js Scene vs Fable 5.2 — play on EvalCases](https://files.evalcases.com/cases/astra-threejs-scene-vs-fable/video-1-poster-316877c56640.jpg)](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable)
+[![Three.js Scene vs Fable 5.2 — watch on EvalCases](https://files.evalcases.com/cases/astra-threejs-scene-vs-fable/video-1-poster-316877c56640.jpg)](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable) · [Video file](https://files.evalcases.com/cases/astra-threejs-scene-vs-fable/video-1-7f3f45c47996.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable)
 
 ## What the author said
 

@@ -19,9 +19,9 @@ Build a cinematic, photorealistic 3D diorama of a city block cut open to show th
 
 ## Output
 
-[![GPT-6.2 Astra Night City-Block Subway Diorama — play on EvalCases](https://files.evalcases.com/cases/diegocabezas01-gpt-6-2-astra-subway-diorama/x-image-4f0478465d40.jpg)](https://www.evalcases.com/cases/diegocabezas01-gpt-6-2-astra-subway-diorama)
+[![GPT-6.2 Astra Night City-Block Subway Diorama — watch on EvalCases](https://files.evalcases.com/cases/diegocabezas01-gpt-6-2-astra-subway-diorama/x-image-4f0478465d40.jpg)](https://www.evalcases.com/cases/diegocabezas01-gpt-6-2-astra-subway-diorama)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/diegocabezas01-gpt-6-2-astra-subway-diorama) · [Video file](https://files.evalcases.com/cases/diegocabezas01-gpt-6-2-astra-subway-diorama/x-video-88b729ff55a5.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/diegocabezas01-gpt-6-2-astra-subway-diorama)
 
 **Note:** 作者在模型名后写了 Ultra，按基础模型 gpt-6-2-astra 收录。
 

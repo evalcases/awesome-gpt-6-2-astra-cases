@@ -13,9 +13,9 @@ A 3D ice cathedral built in 40 minutes for $8.20, about 10x cheaper than Fable 5
 
 ## Side-by-side output
 
-[![Cathedral of Ice — play on EvalCases](https://files.evalcases.com/cases/astra-cathedral-of-ice/video-1-poster-4f71512fba3b.jpg)](https://www.evalcases.com/cases/astra-cathedral-of-ice)
+[![Cathedral of Ice — watch on EvalCases](https://files.evalcases.com/cases/astra-cathedral-of-ice/video-1-poster-4f71512fba3b.jpg)](https://www.evalcases.com/cases/astra-cathedral-of-ice)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-cathedral-of-ice) · [Video file](https://files.evalcases.com/cases/astra-cathedral-of-ice/video-1-7a979af2b988.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-cathedral-of-ice)
 
 ## What the author said
 

@@ -14,9 +14,9 @@ A realistic water splash simulation generated in about 20 seconds from one promp
 
 ## Output
 
-[![Water Splash — play on EvalCases](https://files.evalcases.com/cases/astra-water-splash/video-1-poster-2c7091789cf7.jpg)](https://www.evalcases.com/cases/astra-water-splash)
+[![Water Splash — watch on EvalCases](https://files.evalcases.com/cases/astra-water-splash/video-1-poster-2c7091789cf7.jpg)](https://www.evalcases.com/cases/astra-water-splash)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-water-splash) · [Video file](https://files.evalcases.com/cases/astra-water-splash/video-1-4e311fae108c.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-water-splash)
 
 **Note:** Via @LDT0545 on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 

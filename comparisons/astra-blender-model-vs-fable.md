@@ -14,9 +14,9 @@ A 3D model built and animated by driving Blender, compared with Fable 5.2 on the
 
 ## Side-by-side output
 
-[![Blender Model vs Fable 5.2 — play on EvalCases](https://files.evalcases.com/cases/astra-blender-model-vs-fable/video-1-poster-a9e7cdc1c42b.jpg)](https://www.evalcases.com/cases/astra-blender-model-vs-fable)
+[![Blender Model vs Fable 5.2 — watch on EvalCases](https://files.evalcases.com/cases/astra-blender-model-vs-fable/video-1-poster-a9e7cdc1c42b.jpg)](https://www.evalcases.com/cases/astra-blender-model-vs-fable)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-blender-model-vs-fable) · [Video file](https://files.evalcases.com/cases/astra-blender-model-vs-fable/video-1-fec11133475c.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-blender-model-vs-fable)
 
 ## What the author said
 

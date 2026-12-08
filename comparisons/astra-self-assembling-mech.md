@@ -14,9 +14,9 @@ A cinematic Three.js sci-fi mech that assembles itself, powers up and launches i
 
 ## Side-by-side output
 
-[![Self-Assembling Sci-Fi Mech — play on EvalCases](https://files.evalcases.com/cases/astra-self-assembling-mech/video-1-poster-2feaae462e61.jpg)](https://www.evalcases.com/cases/astra-self-assembling-mech)
+[![Self-Assembling Sci-Fi Mech — watch on EvalCases](https://files.evalcases.com/cases/astra-self-assembling-mech/video-1-poster-2feaae462e61.jpg)](https://www.evalcases.com/cases/astra-self-assembling-mech)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-self-assembling-mech) · [Video file](https://files.evalcases.com/cases/astra-self-assembling-mech/video-1-933c580bfde5.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-self-assembling-mech)
 
 ## What the author said
 

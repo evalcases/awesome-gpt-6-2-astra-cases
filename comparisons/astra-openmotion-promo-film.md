@@ -13,9 +13,9 @@ A short motion-design promo film for OpenMotion, shown plain and with the OpenMo
 
 ## Side-by-side output
 
-[![OpenMotion Promo Film — play on EvalCases](https://files.evalcases.com/cases/astra-openmotion-promo-film/video-1-poster-b68ada04b8dd.jpg)](https://www.evalcases.com/cases/astra-openmotion-promo-film)
+[![OpenMotion Promo Film — watch on EvalCases](https://files.evalcases.com/cases/astra-openmotion-promo-film/video-1-poster-b68ada04b8dd.jpg)](https://www.evalcases.com/cases/astra-openmotion-promo-film)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/astra-openmotion-promo-film) · [Video file](https://files.evalcases.com/cases/astra-openmotion-promo-film/video-1-9e8d3af4dee1.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-openmotion-promo-film)
 
 ## What the author said
 
