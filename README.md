@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/gpt-6-2-astra"><img src="assets/banner.png" width="100%" alt="GPT-6.2 Astra examples &amp; prompts on VibeBench"></a>
+
 # Awesome GPT-6.2 Astra cases: examples & prompts
 
 The best real-world GPT-6.2 Astra outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
@@ -38,7 +40,7 @@ The best real-world GPT-6.2 Astra outputs people posted, picked by [VibeBench](h
 </tr>
 </table>
 
-## Comparisons (25)
+## Comparisons (26)
 
 GPT-6.2 Astra side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -75,11 +77,12 @@ GPT-6.2 Astra side by side with other models. Each comparison also appears in th
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="assets/thumbs/build-an-engine-four-models.jpg" width="200" alt="Build an Engine: Four-Model Comparison"></a><br><a href="comparisons/build-an-engine-four-models.md">Build an Engine: Four-Model Comparison</a> · 👍 121</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/solenxp-gpt-6-2-astra-vs-step-5-gta-browser"><img src="assets/thumbs/solenxp-gpt-6-2-astra-vs-step-5-gta-browser.jpg" width="200" alt="GPT-6.2 Astra vs Step 5: GTA-Style Browser Games"></a><br><a href="comparisons/solenxp-gpt-6-2-astra-vs-step-5-gta-browser.md">GPT-6.2 Astra vs Step 5: GTA-Style Browser Games</a> · 👍 51</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-3d-chrome-dino"><img src="assets/thumbs/astra-3d-chrome-dino.jpg" width="200" alt="3D Chrome Dino"></a><br><a href="comparisons/astra-3d-chrome-dino.md">3D Chrome Dino</a> · 👍 114</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare"><img src="assets/thumbs/chrome-dino-ragdoll-nightmare.jpg" width="200" alt="3D Chrome Dino with Ragdoll Crashes"></a><br><a href="comparisons/chrome-dino-ragdoll-nightmare.md">3D Chrome Dino with Ragdoll Crashes</a> · 👍 114</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormbreak-lighthouse-four-models"><img src="assets/thumbs/stormbreak-lighthouse-four-models.jpg" width="200" alt="Stormbreak Lighthouse: Four-Model Comparison"></a><br><a href="comparisons/stormbreak-lighthouse-four-models.md">Stormbreak Lighthouse: Four-Model Comparison</a> · 👍 101</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormbreak-lighthouse-four-models"><img src="assets/thumbs/stormbreak-lighthouse-four-models.jpg" width="200" alt="Stormbreak Lighthouse: Four-Model Comparison"></a><br><a href="comparisons/stormbreak-lighthouse-four-models.md">Stormbreak Lighthouse: Four-Model Comparison</a> · 👍 101</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship"><img src="assets/thumbs/minimax-m4-vs-gpt-6-2-astra-spaceship.jpg" width="200" alt="MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships"></a><br><a href="comparisons/minimax-m4-vs-gpt-6-2-astra-spaceship.md">MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships</a> · 👍 32</td>
 </tr>
 </table>
