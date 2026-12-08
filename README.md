@@ -40,7 +40,7 @@ The best real-world GPT-6.2 Astra outputs people posted, picked by [VibeBench](h
 </tr>
 </table>
 
-## Comparisons (26)
+## Comparisons (29)
 
 GPT-6.2 Astra side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -71,18 +71,23 @@ GPT-6.2 Astra side by side with other models. Each comparison also appears in th
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-openmotion-promo-film"><img src="assets/thumbs/astra-openmotion-promo-film.jpg" width="200" alt="OpenMotion Promo Film"></a><br><a href="comparisons/astra-openmotion-promo-film.md">OpenMotion Promo Film</a> · 👍 157</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-koi-pond"><img src="assets/thumbs/vib3coded-opus-5-5-vs-astra-jelly-koi-pond.jpg" width="200" alt="Opus 5.5 vs GPT-6.2 Astra Jelly Koi Pond"></a><br><a href="comparisons/vib3coded-opus-5-5-vs-astra-jelly-koi-pond.md">Opus 5.5 vs GPT-6.2 Astra Jelly Koi Pond</a> · 👍 81</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-self-assembling-mech"><img src="assets/thumbs/astra-self-assembling-mech.jpg" width="200" alt="Self-Assembling Sci-Fi Mech"></a><br><a href="comparisons/astra-self-assembling-mech.md">Self-Assembling Sci-Fi Mech</a> · 👍 149</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sci-fi-mech-assembly-launch"><img src="assets/thumbs/sci-fi-mech-assembly-launch.jpg" width="200" alt="Sci-Fi Mech Assembly and Launch"></a><br><a href="comparisons/sci-fi-mech-assembly-launch.md">Sci-Fi Mech Assembly and Launch</a> · 👍 149</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station"><img src="assets/thumbs/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station.jpg" width="200" alt="GPT-6.2 Astra vs Opus 5.6: Space Station"></a><br><a href="comparisons/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station.md">GPT-6.2 Astra vs Opus 5.6: Space Station</a> · 👍 90</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station"><img src="assets/thumbs/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station.jpg" width="200" alt="GPT-6.2 Astra vs Opus 5.6: Space Station"></a><br><a href="comparisons/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station.md">GPT-6.2 Astra vs Opus 5.6: Space Station</a> · 👍 90</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-jelly-crab"><img src="assets/thumbs/vib3coded-opus-5-5-vs-astra-jelly-crab.jpg" width="200" alt="Opus 5.5 vs GPT-6.2 Astra Jelly Crab"></a><br><a href="comparisons/vib3coded-opus-5-5-vs-astra-jelly-crab.md">Opus 5.5 vs GPT-6.2 Astra Jelly Crab</a> · 👍 83</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vib3coded-opus-5-5-vs-astra-bradley-threejs"><img src="assets/thumbs/vib3coded-opus-5-5-vs-astra-bradley-threejs.jpg" width="200" alt="Opus 5.5 vs GPT-6.2 Astra Bradley in Three.js"></a><br><a href="comparisons/vib3coded-opus-5-5-vs-astra-bradley-threejs.md">Opus 5.5 vs GPT-6.2 Astra Bradley in Three.js</a> · 👍 76</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="assets/thumbs/build-an-engine-four-models.jpg" width="200" alt="Build an Engine: Four-Model Comparison"></a><br><a href="comparisons/build-an-engine-four-models.md">Build an Engine: Four-Model Comparison</a> · 👍 121</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/solenxp-gpt-6-2-astra-vs-step-5-gta-browser"><img src="assets/thumbs/solenxp-gpt-6-2-astra-vs-step-5-gta-browser.jpg" width="200" alt="GPT-6.2 Astra vs Step 5: GTA-Style Browser Games"></a><br><a href="comparisons/solenxp-gpt-6-2-astra-vs-step-5-gta-browser.md">GPT-6.2 Astra vs Step 5: GTA-Style Browser Games</a> · 👍 51</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-3d-chrome-dino"><img src="assets/thumbs/astra-3d-chrome-dino.jpg" width="200" alt="3D Chrome Dino"></a><br><a href="comparisons/astra-3d-chrome-dino.md">3D Chrome Dino</a> · 👍 114</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare"><img src="assets/thumbs/chrome-dino-ragdoll-nightmare.jpg" width="200" alt="3D Chrome Dino with Ragdoll Crashes"></a><br><a href="comparisons/chrome-dino-ragdoll-nightmare.md">3D Chrome Dino with Ragdoll Crashes</a> · 👍 114</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormbreak-lighthouse-four-models"><img src="assets/thumbs/stormbreak-lighthouse-four-models.jpg" width="200" alt="Stormbreak Lighthouse: Four-Model Comparison"></a><br><a href="comparisons/stormbreak-lighthouse-four-models.md">Stormbreak Lighthouse: Four-Model Comparison</a> · 👍 101</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormbreak-lighthouse-four-models"><img src="assets/thumbs/stormbreak-lighthouse-four-models.jpg" width="200" alt="Stormbreak Lighthouse: Four-Model Comparison"></a><br><a href="comparisons/stormbreak-lighthouse-four-models.md">Stormbreak Lighthouse: Four-Model Comparison</a> · 👍 101</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship"><img src="assets/thumbs/minimax-m4-vs-gpt-6-2-astra-spaceship.jpg" width="200" alt="MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships"></a><br><a href="comparisons/minimax-m4-vs-gpt-6-2-astra-spaceship.md">MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships</a> · 👍 32</td>
 </tr>
 </table>
