@@ -1,6 +1,6 @@
 # WebGPU 3D Demo
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-webgpu-3d-demo
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-webgpu-3d-demo
 
 A browser-run WebGPU 3D graphics demo, guided by an image reference.
 
@@ -14,13 +14,13 @@ A browser-run WebGPU 3D graphics demo, guided by an image reference.
 
 ## Output
 
-[![WebGPU 3D Demo — watch on EvalCases](https://files.evalcases.com/cases/astra-webgpu-3d-demo/video-1-poster-50e4b40fc1c0.jpg)](https://www.evalcases.com/cases/astra-webgpu-3d-demo)
+[![WebGPU 3D Demo — watch on VibeBench](https://files.evalcases.com/cases/astra-webgpu-3d-demo/video-1-poster-50e4b40fc1c0.jpg)](https://www.evalcases.com/cases/astra-webgpu-3d-demo)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-webgpu-3d-demo)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-webgpu-3d-demo)
 
 **Note:** Via @pvncher on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 
 ---
-[Original post](https://x.com/pvncher/status/2122755434758967623) by @pvncher · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-webgpu-3d-demo)
+[Original post](https://x.com/pvncher/status/2122755434758967623) by @pvncher · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-webgpu-3d-demo)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

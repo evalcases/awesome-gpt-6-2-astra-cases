@@ -1,6 +1,6 @@
 # Cathedral of Ice
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-cathedral-of-ice
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-cathedral-of-ice
 
 A 3D ice cathedral built in 40 minutes for $8.20, about 10x cheaper than Fable 5.2 but less refined.
 
@@ -13,9 +13,9 @@ A 3D ice cathedral built in 40 minutes for $8.20, about 10x cheaper than Fable 5
 
 ## Side-by-side output
 
-[![Cathedral of Ice — watch on EvalCases](https://files.evalcases.com/cases/astra-cathedral-of-ice/video-1-poster-4f71512fba3b.jpg)](https://www.evalcases.com/cases/astra-cathedral-of-ice)
+[![Cathedral of Ice — watch on VibeBench](https://files.evalcases.com/cases/astra-cathedral-of-ice/video-1-poster-4f71512fba3b.jpg)](https://www.evalcases.com/cases/astra-cathedral-of-ice)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-cathedral-of-ice)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-cathedral-of-ice)
 
 ## What the author said
 
@@ -37,6 +37,6 @@ A 3D ice cathedral built in 40 minutes for $8.20, about 10x cheaper than Fable 5
 > Cheap and fast, or the best quality? 👀
 
 ---
-[Original post](https://x.com/EnvolDev/status/2122773694783349144) by @EnvolDev · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-cathedral-of-ice)
+[Original post](https://x.com/EnvolDev/status/2122773694783349144) by @EnvolDev · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-cathedral-of-ice)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

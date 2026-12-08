@@ -1,6 +1,6 @@
 # New York City Atlas
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-new-york-city-atlas
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-new-york-city-atlas
 
 An explorable 3D New York atlas built with Blender, from a Manhattan chess workshop to a Brooklyn rooftop railway, with an original score.
 
@@ -21,6 +21,6 @@ An explorable 3D New York atlas built with Blender, from a Manhattan chess works
 **Note:** Via @DeryaTR_ on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 
 ---
-[Original post](https://x.com/DeryaTR_/status/2122779376769171510) by @DeryaTR_ · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-new-york-city-atlas)
+[Original post](https://x.com/DeryaTR_/status/2122779376769171510) by @DeryaTR_ · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-new-york-city-atlas)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

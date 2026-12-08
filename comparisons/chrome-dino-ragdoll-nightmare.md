@@ -1,6 +1,6 @@
 # 3D Chrome Dino with Ragdoll Crashes
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare
 
 A 3D Chrome Dino game with ragdoll physics and real crashes, built by GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Hydrogen from the same prompt.
 
@@ -13,9 +13,9 @@ A 3D Chrome Dino game with ragdoll physics and real crashes, built by GPT-6.2 As
 
 ## Side-by-side output
 
-[![3D Chrome Dino with Ragdoll Crashes — watch on EvalCases](https://files.evalcases.com/cases/chrome-dino-ragdoll-nightmare/video-1-poster-afcb4c84030c.jpg)](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare)
+[![3D Chrome Dino with Ragdoll Crashes — watch on VibeBench](https://files.evalcases.com/cases/chrome-dino-ragdoll-nightmare/video-1-poster-afcb4c84030c.jpg)](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare)
 
 ## What the author said
 
@@ -33,6 +33,6 @@ A 3D Chrome Dino game with ragdoll physics and real crashes, built by GPT-6.2 As
 > Which one would you play? 👇
 
 ---
-[Original post](https://x.com/noclipepe/status/2122989930699792818) by @noclipepe · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare)
+[Original post](https://x.com/noclipepe/status/2122989930699792818) by @noclipepe · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

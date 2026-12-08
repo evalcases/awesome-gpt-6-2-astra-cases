@@ -1,6 +1,6 @@
 # Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/gaussian-splat-snow-village
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/gaussian-splat-snow-village
 
 A Gaussian-splat snowy village scene at night with falling snow and lit cabins — GLM-5.4's render is compared side-by-side against DeepSeek V4.1 Flash and GPT-6.2 Astra, with GLM's judged the better output.
 
@@ -13,13 +13,13 @@ A Gaussian-splat snowy village scene at night with falling snow and lit cabins �
 
 ## Side-by-side output
 
-[![Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra — watch on EvalCases](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-1-poster-577ca9af340c.jpg)](https://www.evalcases.com/cases/gaussian-splat-snow-village)
+[![Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra — watch on VibeBench](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-1-poster-577ca9af340c.jpg)](https://www.evalcases.com/cases/gaussian-splat-snow-village)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gaussian-splat-snow-village)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gaussian-splat-snow-village)
 
-[![Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra — watch on EvalCases](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-2-poster-ac731e6a1ae0.jpg)](https://www.evalcases.com/cases/gaussian-splat-snow-village)
+[![Gaussian Splat Snow Village — GLM-5.4 vs DeepSeek & Astra — watch on VibeBench](https://files.evalcases.com/cases/gaussian-splat-snow-village/video-2-poster-ac731e6a1ae0.jpg)](https://www.evalcases.com/cases/gaussian-splat-snow-village)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gaussian-splat-snow-village)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gaussian-splat-snow-village)
 
 ## What the author said
 
@@ -34,6 +34,6 @@ A Gaussian-splat snowy village scene at night with falling snow and lit cabins �
 > Second one is compared to Astra 6.2.
 
 ---
-[Original post](https://x.com/loktar00/status/2124775277482086796) by @loktar00 · added to EvalCases on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/gaussian-splat-snow-village)
+[Original post](https://x.com/loktar00/status/2124775277482086796) by @loktar00 · added to VibeBench on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/gaussian-splat-snow-village)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

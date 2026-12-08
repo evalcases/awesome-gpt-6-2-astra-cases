@@ -1,6 +1,6 @@
 # From-Scratch Game Scene
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-from-scratch-game-scene
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-from-scratch-game-scene
 
 A game scene where every asset was created from scratch in code, polished enough to replace placeholders.
 
@@ -13,13 +13,13 @@ A game scene where every asset was created from scratch in code, polished enough
 
 ## Output
 
-[![From-Scratch Game Scene — watch on EvalCases](https://files.evalcases.com/cases/astra-from-scratch-game-scene/video-1-poster-bd6df4df0199.jpg)](https://www.evalcases.com/cases/astra-from-scratch-game-scene)
+[![From-Scratch Game Scene — watch on VibeBench](https://files.evalcases.com/cases/astra-from-scratch-game-scene/video-1-poster-bd6df4df0199.jpg)](https://www.evalcases.com/cases/astra-from-scratch-game-scene)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-from-scratch-game-scene)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-from-scratch-game-scene)
 
 **Note:** Via @TokenGremlin on X. Early-access output. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 
 ---
-[Original post](https://x.com/TokenGremlin/status/2121651873430052967) by @TokenGremlin · added to EvalCases on 2026-11-14 · [View on evalcases.com](https://www.evalcases.com/cases/astra-from-scratch-game-scene)
+[Original post](https://x.com/TokenGremlin/status/2121651873430052967) by @TokenGremlin · added to VibeBench on 2026-11-14 · [View on evalcases.com](https://www.evalcases.com/cases/astra-from-scratch-game-scene)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

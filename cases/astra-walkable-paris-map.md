@@ -1,6 +1,6 @@
 # Walkable 3D Paris
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-walkable-paris-map
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-walkable-paris-map
 
 A 1:1 walkable, drivable 3D map of Paris with traffic, buses, pedestrians, bikes and 50+ modelled landmarks.
 
@@ -13,13 +13,13 @@ A 1:1 walkable, drivable 3D map of Paris with traffic, buses, pedestrians, bikes
 
 ## Output
 
-[![Walkable 3D Paris — watch on EvalCases](https://files.evalcases.com/cases/astra-walkable-paris-map/video-1-poster-8b311fdcb083.jpg)](https://www.evalcases.com/cases/astra-walkable-paris-map)
+[![Walkable 3D Paris — watch on VibeBench](https://files.evalcases.com/cases/astra-walkable-paris-map/video-1-poster-8b311fdcb083.jpg)](https://www.evalcases.com/cases/astra-walkable-paris-map)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-walkable-paris-map)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-walkable-paris-map)
 
 **Note:** Via @Dimillian on X. Mix of authored assets and procedural landmass and textures. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 
 ---
-[Original post](https://x.com/Dimillian/status/2122753859281928626) by @Dimillian · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-walkable-paris-map)
+[Original post](https://x.com/Dimillian/status/2122753859281928626) by @Dimillian · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-walkable-paris-map)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

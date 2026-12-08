@@ -1,6 +1,6 @@
 # Blender Model vs Fable 5.2
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-blender-model-vs-fable
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-blender-model-vs-fable
 
 A 3D model built and animated by driving Blender, compared with Fable 5.2 on the same task using far fewer tokens.
 
@@ -14,9 +14,9 @@ A 3D model built and animated by driving Blender, compared with Fable 5.2 on the
 
 ## Side-by-side output
 
-[![Blender Model vs Fable 5.2 — watch on EvalCases](https://files.evalcases.com/cases/astra-blender-model-vs-fable/video-1-poster-a9e7cdc1c42b.jpg)](https://www.evalcases.com/cases/astra-blender-model-vs-fable)
+[![Blender Model vs Fable 5.2 — watch on VibeBench](https://files.evalcases.com/cases/astra-blender-model-vs-fable/video-1-poster-a9e7cdc1c42b.jpg)](https://www.evalcases.com/cases/astra-blender-model-vs-fable)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-blender-model-vs-fable)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-blender-model-vs-fable)
 
 ## What the author said
 
@@ -50,6 +50,6 @@ A 3D model built and animated by driving Blender, compared with Fable 5.2 on the
 > Funny thing - 2nd iteration in Astra made the render quality better and the animation - a complete trash..
 
 ---
-[Original post](https://x.com/AmirMushich/status/2122815524124152216) by @AmirMushich · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-blender-model-vs-fable)
+[Original post](https://x.com/AmirMushich/status/2122815524124152216) by @AmirMushich · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-blender-model-vs-fable)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

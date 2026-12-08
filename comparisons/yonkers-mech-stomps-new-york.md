@@ -1,6 +1,6 @@
 # Yonkers Mech Stomps New York
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/yonkers-mech-stomps-new-york
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/yonkers-mech-stomps-new-york
 
 A Three.js animation in which Yonkers stands up as a giant mech and stomps through Manhattan, Queens and Brooklyn, built on OpenStreetMap data.
 
@@ -20,15 +20,15 @@ Make a three js animation where yonkers stands up as a big mech (cool stand up m
 
 ## Side-by-side output
 
-[![Yonkers Mech Stomps New York — watch on EvalCases](https://files.evalcases.com/cases/yonkers-mech-stomps-new-york/video-1-poster-5c704da713fe.jpg)](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
+[![Yonkers Mech Stomps New York — watch on VibeBench](https://files.evalcases.com/cases/yonkers-mech-stomps-new-york/video-1-poster-5c704da713fe.jpg)](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
 
 ## What the author said
 
 > Here's GPT-6.2 Astra and GPT-6.2 Sol for "Make a three js animation where yonkers stands up as a big mech (cool stand up motion) and stomps around manhattan and queens and Brooklyn, use openstreetmap mapping data" https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/
 
 ---
-[Original post](https://x.com/simonw/status/2122822310428279136) by @simonw · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
+[Original post](https://x.com/simonw/status/2122822310428279136) by @simonw · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

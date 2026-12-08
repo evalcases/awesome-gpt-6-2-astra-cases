@@ -1,6 +1,6 @@
 # Mossy Robot in the Forest
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-mossy-forest-robot
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-mossy-forest-robot
 
 An anime-style animation of a moss-covered robot resting in a sunlit forest, made by the model on its own.
 
@@ -13,13 +13,13 @@ An anime-style animation of a moss-covered robot resting in a sunlit forest, mad
 
 ## Output
 
-[![Mossy Robot in the Forest — watch on EvalCases](https://files.evalcases.com/cases/astra-mossy-forest-robot/video-1-poster-21f43f9ed9cc.jpg)](https://www.evalcases.com/cases/astra-mossy-forest-robot)
+[![Mossy Robot in the Forest — watch on VibeBench](https://files.evalcases.com/cases/astra-mossy-forest-robot/video-1-poster-21f43f9ed9cc.jpg)](https://www.evalcases.com/cases/astra-mossy-forest-robot)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-mossy-forest-robot)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-mossy-forest-robot)
 
 **Note:** Via @TokenGremlin on X. The creator notes the model made the video itself. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 
 ---
-[Original post](https://x.com/TokenGremlin/status/2117591011388010548) by @TokenGremlin · added to EvalCases on 2026-11-03 · [View on evalcases.com](https://www.evalcases.com/cases/astra-mossy-forest-robot)
+[Original post](https://x.com/TokenGremlin/status/2117591011388010548) by @TokenGremlin · added to VibeBench on 2026-11-03 · [View on evalcases.com](https://www.evalcases.com/cases/astra-mossy-forest-robot)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

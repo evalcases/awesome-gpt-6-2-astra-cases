@@ -1,6 +1,6 @@
 # GTA-Style Open World
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-gta-style-open-world
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-gta-style-open-world
 
 A playable GTA-style city with missions, neon-lit wet streets and drift handling, built in 1 h 26 m.
 
@@ -13,9 +13,9 @@ A playable GTA-style city with missions, neon-lit wet streets and drift handling
 
 ## Side-by-side output
 
-[![GTA-Style Open World — watch on EvalCases](https://files.evalcases.com/cases/astra-gta-style-open-world/video-1-poster-ba10e5774855.jpg)](https://www.evalcases.com/cases/astra-gta-style-open-world)
+[![GTA-Style Open World — watch on VibeBench](https://files.evalcases.com/cases/astra-gta-style-open-world/video-1-poster-ba10e5774855.jpg)](https://www.evalcases.com/cases/astra-gta-style-open-world)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-gta-style-open-world)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-gta-style-open-world)
 
 ## What the author said
 
@@ -46,6 +46,6 @@ A playable GTA-style city with missions, neon-lit wet streets and drift handling
 > the prompt that built both is below ↓
 
 ---
-[Original post](https://x.com/ericmaskfr/status/2122797438326943962) by @ericmaskfr · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-gta-style-open-world)
+[Original post](https://x.com/ericmaskfr/status/2122797438326943962) by @ericmaskfr · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-gta-style-open-world)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

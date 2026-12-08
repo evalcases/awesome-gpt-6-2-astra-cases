@@ -1,6 +1,6 @@
 # Singapore Replica Explainer
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-singapore-replica-explainer
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-singapore-replica-explainer
 
 A short explainer video the model made about how it built a full replica of Singapore across 100+ Codex threads.
 
@@ -13,13 +13,13 @@ A short explainer video the model made about how it built a full replica of Sing
 
 ## Output
 
-[![Singapore Replica Explainer — watch on EvalCases](https://files.evalcases.com/cases/astra-singapore-replica-explainer/video-1-poster-418c463478bf.jpg)](https://www.evalcases.com/cases/astra-singapore-replica-explainer)
+[![Singapore Replica Explainer — watch on VibeBench](https://files.evalcases.com/cases/astra-singapore-replica-explainer/video-1-poster-418c463478bf.jpg)](https://www.evalcases.com/cases/astra-singapore-replica-explainer)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-singapore-replica-explainer)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-singapore-replica-explainer)
 
 **Note:** Via @gabrielchua on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 
 ---
-[Original post](https://x.com/gabrielchua/status/2122772868270579949) by @gabrielchua · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-singapore-replica-explainer)
+[Original post](https://x.com/gabrielchua/status/2122772868270579949) by @gabrielchua · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-singapore-replica-explainer)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._
