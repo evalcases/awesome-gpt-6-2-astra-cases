@@ -47,7 +47,7 @@ The best real-world GPT-6.2 Astra outputs people posted, picked by [VibeBench](h
 </tr>
 </table>
 
-## Comparisons (45)
+## Comparisons (46)
 
 GPT-6.2 Astra side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -119,6 +119,7 @@ GPT-6.2 Astra side by side with other models. Each comparison also appears in th
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-rocket-scene-four-models"><img src="assets/thumbs/astra-rocket-scene-four-models.jpg" width="200" alt="Rocket Scene Across Four GPT Models"></a><br><a href="comparisons/astra-rocket-scene-four-models.md">Rocket Scene Across Four GPT Models</a> · 👍 52</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 14</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-baked-binaries-round-2"><img src="assets/thumbs/astra-baked-binaries-round-2.jpg" width="200" alt="Three.js Benchmark Round 2"></a><br><a href="comparisons/astra-baked-binaries-round-2.md">Three.js Benchmark Round 2</a> · 👍 29</td>
 </tr>
 </table>
