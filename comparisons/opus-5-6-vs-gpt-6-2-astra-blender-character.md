@@ -10,7 +10,7 @@ The same prompt and the same reference image in Blender. Claude Opus 5.6 is on t
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender, Python |
 | Author | [@masamunecode](https://x.com/masamunecode) |
-| Original post | 50k views · 175 likes · 9 reposts · 14 replies (as of 2026-12-07) |
+| Original post | 51k views · 177 likes · 9 reposts · 123 bookmarks · 14 replies (as of 2026-12-08) |
 
 ## Side-by-side output
 

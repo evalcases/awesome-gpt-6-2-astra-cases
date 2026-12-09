@@ -9,7 +9,7 @@ Same short prompt compared on Claude Fable 5.2 and GPT-6.2 Astra, shown in one v
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.2 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@kinderlayer](https://x.com/kinderlayer) |
-| Original post | 2.9M views · 2k likes · 46 reposts · 56 replies (as of 2026-12-07) |
+| Original post | 2.9M views · 2k likes · 46 reposts · 912 bookmarks · 56 replies (as of 2026-12-08) |
 
 ## Prompt
 
