@@ -1,6 +1,6 @@
 # Water Splash
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-water-splash
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-water-splash
 
 A realistic water splash simulation generated in about 20 seconds from one prompt.
 
@@ -14,13 +14,13 @@ A realistic water splash simulation generated in about 20 seconds from one promp
 
 ## Output
 
-[![Water Splash — watch on VibeBench](https://files.evalcases.com/cases/astra-water-splash/video-1-poster-2c7091789cf7.jpg)](https://www.evalcases.com/cases/astra-water-splash)
+[![Water Splash — watch on EvalCases](https://files.evalcases.com/cases/astra-water-splash/video-1-poster-2c7091789cf7.jpg)](https://www.evalcases.com/cases/astra-water-splash)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-water-splash)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-water-splash)
 
 **Note:** Via @LDT0545 on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 
 ---
-[Original post](https://x.com/LDT0545/status/2122767172091158756) by @LDT0545 · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-water-splash)
+[Original post](https://x.com/LDT0545/status/2122767172091158756) by @LDT0545 · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-water-splash)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

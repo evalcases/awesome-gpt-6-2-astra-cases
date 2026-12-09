@@ -1,6 +1,6 @@
 # Three.js Scene vs Fable 5.2
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-threejs-scene-vs-fable
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-threejs-scene-vs-fable
 
 A Three.js scene built over 5 h 34 m of compute, compared with Fable 5.2 on the same task and output size (32.9 MB vs 242 KB).
 
@@ -14,9 +14,9 @@ A Three.js scene built over 5 h 34 m of compute, compared with Fable 5.2 on the 
 
 ## Side-by-side output
 
-[![Three.js Scene vs Fable 5.2 — watch on VibeBench](https://files.evalcases.com/cases/astra-threejs-scene-vs-fable/video-1-poster-316877c56640.jpg)](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable)
+[![Three.js Scene vs Fable 5.2 — watch on EvalCases](https://files.evalcases.com/cases/astra-threejs-scene-vs-fable/video-1-poster-316877c56640.jpg)](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable)
 
 ## What the author said
 
@@ -28,6 +28,6 @@ A Three.js scene built over 5 h 34 m of compute, compared with Fable 5.2 on the 
 > @threejs
 
 ---
-[Original post](https://x.com/dom_scholz/status/2122862040326807696) by @dom_scholz · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable)
+[Original post](https://x.com/dom_scholz/status/2122862040326807696) by @dom_scholz · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-threejs-scene-vs-fable)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Realistic NPC Gestures
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-realistic-npc-gestures
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-realistic-npc-gestures
 
 A one-shot upgrade of a game cutscene so the NPC uses realistic eye contact and hand gestures that fit his hostility.
 
@@ -20,13 +20,13 @@ The NPC in this sequence feels fake. Please make him do realistic gestures that 
 
 ## Output
 
-[![Realistic NPC Gestures — watch on VibeBench](https://files.evalcases.com/cases/astra-realistic-npc-gestures/video-1-poster-f1d51d981cb2.jpg)](https://www.evalcases.com/cases/astra-realistic-npc-gestures)
+[![Realistic NPC Gestures — watch on EvalCases](https://files.evalcases.com/cases/astra-realistic-npc-gestures/video-1-poster-f1d51d981cb2.jpg)](https://www.evalcases.com/cases/astra-realistic-npc-gestures)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-realistic-npc-gestures)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-realistic-npc-gestures)
 
 **Note:** Via @MrCollison on X. Listed on SandBase Lab (sandbase.ai/lab/ai-videos/gpt-6-2-astra).
 
 ---
-[Original post](https://x.com/MrCollison/status/2122788211735048348) by @MrCollison · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-realistic-npc-gestures)
+[Original post](https://x.com/MrCollison/status/2122788211735048348) by @MrCollison · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/astra-realistic-npc-gestures)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

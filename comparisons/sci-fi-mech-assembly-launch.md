@@ -1,6 +1,6 @@
 # Sci-Fi Mech Assembly and Launch
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/sci-fi-mech-assembly-launch
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/sci-fi-mech-assembly-launch
 
 A cinematic Three.js sci-fi mech that assembles itself, powers up and launches into the sky, built by GPT-6.2 Astra and GPT-6.2 Sol from the same prompt.
 
@@ -14,9 +14,9 @@ A cinematic Three.js sci-fi mech that assembles itself, powers up and launches i
 
 ## Side-by-side output
 
-[![Sci-Fi Mech Assembly and Launch — watch on VibeBench](https://files.evalcases.com/cases/sci-fi-mech-assembly-launch/video-1-poster-4fd278c5ec62.jpg)](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch)
+[![Sci-Fi Mech Assembly and Launch — watch on EvalCases](https://files.evalcases.com/cases/sci-fi-mech-assembly-launch/video-1-poster-4fd278c5ec62.jpg)](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch)
 
 ## What the author said
 
@@ -29,6 +29,6 @@ A cinematic Three.js sci-fi mech that assembles itself, powers up and launches i
 > Complete cost/token breakdown and prompt below 👇
 
 ---
-[Original post](https://x.com/alohaproxy/status/2123030965777821985) by @alohaproxy · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch)
+[Original post](https://x.com/alohaproxy/status/2123030965777821985) by @alohaproxy · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

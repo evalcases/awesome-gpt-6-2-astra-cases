@@ -1,6 +1,6 @@
 # 3D Chrome Dino
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-3d-chrome-dino
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-3d-chrome-dino
 
 A 3D Chrome Dino game with ragdoll physics and real crashes, built in 23 minutes for $2.70.
 
@@ -13,9 +13,9 @@ A 3D Chrome Dino game with ragdoll physics and real crashes, built in 23 minutes
 
 ## Side-by-side output
 
-[![3D Chrome Dino — watch on VibeBench](https://files.evalcases.com/cases/astra-3d-chrome-dino/video-1-poster-69870fbb2153.jpg)](https://www.evalcases.com/cases/astra-3d-chrome-dino)
+[![3D Chrome Dino — watch on EvalCases](https://files.evalcases.com/cases/astra-3d-chrome-dino/video-1-poster-69870fbb2153.jpg)](https://www.evalcases.com/cases/astra-3d-chrome-dino)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-3d-chrome-dino)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-3d-chrome-dino)
 
 ## What the author said
 
@@ -33,6 +33,6 @@ A 3D Chrome Dino game with ragdoll physics and real crashes, built in 23 minutes
 > Which one would you play? 👇
 
 ---
-[Original post](https://x.com/noclipepe/status/2122989930699792818) by @noclipepe · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-3d-chrome-dino)
+[Original post](https://x.com/noclipepe/status/2122989930699792818) by @noclipepe · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-3d-chrome-dino)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

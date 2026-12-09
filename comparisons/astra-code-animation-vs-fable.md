@@ -1,6 +1,6 @@
 # Code Animation vs Fable 5.5
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-code-animation-vs-fable
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-code-animation-vs-fable
 
 A pure front-end code animation, compared side by side with Fable 5.5's take.
 
@@ -13,9 +13,9 @@ A pure front-end code animation, compared side by side with Fable 5.5's take.
 
 ## Side-by-side output
 
-[![Code Animation vs Fable 5.5 — watch on VibeBench](https://files.evalcases.com/cases/astra-code-animation-vs-fable/video-1-poster-50324050a8a3.jpg)](https://www.evalcases.com/cases/astra-code-animation-vs-fable)
+[![Code Animation vs Fable 5.5 — watch on EvalCases](https://files.evalcases.com/cases/astra-code-animation-vs-fable/video-1-poster-50324050a8a3.jpg)](https://www.evalcases.com/cases/astra-code-animation-vs-fable)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-code-animation-vs-fable)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-code-animation-vs-fable)
 
 ## What the author said
 
@@ -26,6 +26,6 @@ A pure front-end code animation, compared side by side with Fable 5.5's take.
 > GPT 6.2 Astra  can generate complete animations too, but on animation detail and script design it still can’t match Fable 5.5.
 
 ---
-[Original post](https://x.com/Smlay_ero/status/2117210973576765462) by @Smlay_ero · added to VibeBench on 2026-11-02 · [View on evalcases.com](https://www.evalcases.com/cases/astra-code-animation-vs-fable)
+[Original post](https://x.com/Smlay_ero/status/2117210973576765462) by @Smlay_ero · added to EvalCases on 2026-11-02 · [View on evalcases.com](https://www.evalcases.com/cases/astra-code-animation-vs-fable)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

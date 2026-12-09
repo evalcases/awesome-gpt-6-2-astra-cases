@@ -1,6 +1,6 @@
 # Spitfire: Claude Fable 5.2 vs GPT-6.2 Astra
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire
 
 Both models got the same prompt, “build a Spitfire.” Claude Fable 5.2 is on top and GPT-6.2 Astra is on the bottom.
 
@@ -19,9 +19,9 @@ build a Spitfire
 
 ## Side-by-side output
 
-[![Spitfire: Claude Fable 5.2 vs GPT-6.2 Astra — watch on VibeBench](https://files.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire/poster-3e992bd60ecd.jpg)](https://www.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire)
+[![Spitfire: Claude Fable 5.2 vs GPT-6.2 Astra — watch on EvalCases](https://files.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire/poster-3e992bd60ecd.jpg)](https://www.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire)
 
 ## What the author said
 
@@ -33,6 +33,6 @@ build a Spitfire
 > Fable took 20 minutes longer and cost 70% more. Was it worth it?
 
 ---
-[Original post](https://x.com/vib3coded/status/2128543565131428119) by @vib3coded · added to VibeBench on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire)
+[Original post](https://x.com/vib3coded/status/2128543565131428119) by @vib3coded · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

@@ -1,6 +1,6 @@
 # GPT-6.2 Astra vs Opus 5.6: Space Station
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station
 
 vib3coded ran the same space-station task on GPT-6.2 Astra (28 minutes) and Claude Opus 5.6 (46 minutes), and asked why Astra's station looked so much better.
 
@@ -13,9 +13,9 @@ vib3coded ran the same space-station task on GPT-6.2 Astra (28 minutes) and Clau
 
 ## Side-by-side output
 
-[![GPT-6.2 Astra vs Opus 5.6: Space Station — watch on VibeBench](https://files.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station/x-image-407a66cbfd6a.jpg)](https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station)
+[![GPT-6.2 Astra vs Opus 5.6: Space Station — watch on EvalCases](https://files.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station/x-image-407a66cbfd6a.jpg)](https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station)
 
 ## What the author said
 
@@ -24,6 +24,6 @@ vib3coded ran the same space-station task on GPT-6.2 Astra (28 minutes) and Clau
 > Why does Astra’s space station look so much better?
 
 ---
-[Original post](https://x.com/vib3coded/status/2128906056843632815) by @vib3coded · added to VibeBench on 2026-12-05 · [View on evalcases.com](https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station)
+[Original post](https://x.com/vib3coded/status/2128906056843632815) by @vib3coded · added to EvalCases on 2026-12-05 · [View on evalcases.com](https://www.evalcases.com/cases/vib3coded-gpt-6-2-astra-vs-opus-5-6-space-station)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

@@ -1,14 +1,14 @@
-<a href="https://www.evalcases.com/models/gpt-6-2-astra"><img src="assets/banner.png" width="100%" alt="GPT-6.2 Astra examples &amp; prompts on VibeBench"></a>
+<a href="https://www.evalcases.com/models/gpt-6-2-astra"><img src="assets/banner.png" width="100%" alt="GPT-6.2 Astra examples &amp; prompts on EvalCases"></a>
 
 # Awesome GPT-6.2 Astra cases: examples & prompts
 
-The best real-world GPT-6.2 Astra outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world GPT-6.2 Astra outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** OpenAI  
 **Released:** 2026-11-17  
-**On VibeBench:** https://www.evalcases.com/models/gpt-6-2-astra
+**On EvalCases:** https://www.evalcases.com/models/gpt-6-2-astra
 
-## Cases (22)
+## Cases (17)
 
 <table>
 <tr>
@@ -37,17 +37,10 @@ The best real-world GPT-6.2 Astra outputs people posted, picked by [VibeBench](h
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-new-york-city-atlas"><img src="assets/thumbs/astra-new-york-city-atlas.jpg" width="200" alt="New York City Atlas"></a><br><a href="cases/astra-new-york-city-atlas.md">New York City Atlas</a> · 👍 120</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-night-flight-game"><img src="assets/thumbs/astra-night-flight-game.jpg" width="200" alt="Night Flight Game"></a><br><a href="cases/astra-night-flight-game.md">Night Flight Game</a> · 👍 95</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-one-shot-3d-rpg"><img src="assets/thumbs/astra-one-shot-3d-rpg.jpg" width="200" alt="One-Shot 3D RPG"></a><br><a href="cases/astra-one-shot-3d-rpg.md">One-Shot 3D RPG</a> · 👍 93</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-threejs-times-square"><img src="assets/thumbs/astra-threejs-times-square.jpg" width="200" alt="Three.js Times Square"></a><br><a href="cases/astra-threejs-times-square.md">Three.js Times Square</a> · 👍 67</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-game-boy-rpg-score"><img src="assets/thumbs/astra-game-boy-rpg-score.jpg" width="200" alt="Game Boy RPG Score Video"></a><br><a href="cases/astra-game-boy-rpg-score.md">Game Boy RPG Score Video</a> · 👍 58</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-tideline-pelican"><img src="assets/thumbs/astra-tideline-pelican.jpg" width="200" alt="Tideline Pelican"></a><br><a href="cases/astra-tideline-pelican.md">Tideline Pelican</a> · 👍 10</td>
 </tr>
 </table>
 
-## Comparisons (46)
+## Comparisons (30)
 
 GPT-6.2 Astra side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -96,37 +89,13 @@ GPT-6.2 Astra side by side with other models. Each comparison also appears in th
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormbreak-lighthouse-four-models"><img src="assets/thumbs/stormbreak-lighthouse-four-models.jpg" width="200" alt="Stormbreak Lighthouse: Four-Model Comparison"></a><br><a href="comparisons/stormbreak-lighthouse-four-models.md">Stormbreak Lighthouse: Four-Model Comparison</a> · 👍 101</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-threejs-octopus"><img src="assets/thumbs/astra-threejs-octopus.jpg" width="200" alt="Three.js Octopus"></a><br><a href="comparisons/astra-threejs-octopus.md">Three.js Octopus</a> · 👍 96</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-octopus-astra-vs-sol"><img src="assets/thumbs/threejs-octopus-astra-vs-sol.jpg" width="200" alt="Three.js Octopus: Astra vs Sol"></a><br><a href="comparisons/threejs-octopus-astra-vs-sol.md">Three.js Octopus: Astra vs Sol</a> · 👍 96</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-cmp-2125978916569436380"><img src="assets/thumbs/gapscan-cmp-2125978916569436380.jpg" width="200" alt="Opus 5.6 vs Opus 5.5 vs GPT-6.2 Astra vs GPT-6.2 Sol: Can Opus 5.6 (Next) hold up against the newest GPT-6.2?"></a><br><a href="comparisons/gapscan-cmp-2125978916569436380.md">Opus 5.6 vs Opus 5.5 vs GPT-6.2 Astra vs GPT-6.2 Sol: Can Opus 5.6 (Next) hold up against the newest GPT-6.2?</a> · 👍 52</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-wobbling-pineapple"><img src="assets/thumbs/astra-wobbling-pineapple.jpg" width="200" alt="Wobbling Pineapple"></a><br><a href="comparisons/astra-wobbling-pineapple.md">Wobbling Pineapple</a> · 👍 84</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-gta-game-attempt"><img src="assets/thumbs/astra-gta-game-attempt.jpg" width="200" alt="GTA Game Attempt"></a><br><a href="comparisons/astra-gta-game-attempt.md">GTA Game Attempt</a> · 👍 81</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-3d-crash-effects"><img src="assets/thumbs/chrome-dino-3d-crash-effects.jpg" width="200" alt="Chrome Dino with 3D Crash Effects"></a><br><a href="comparisons/chrome-dino-3d-crash-effects.md">Chrome Dino with 3D Crash Effects</a> · 👍 79</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-single-cylinder-engine"><img src="assets/thumbs/astra-single-cylinder-engine.jpg" width="200" alt="Single-Cylinder Engine Cross-Section"></a><br><a href="comparisons/astra-single-cylinder-engine.md">Single-Cylinder Engine Cross-Section</a> · 👍 74</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/finiyang-astra-vs-neon-bianjing-rainbow-bridge"><img src="assets/thumbs/finiyang-astra-vs-neon-bianjing-rainbow-bridge.jpg" width="200" alt="GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨"></a><br><a href="comparisons/finiyang-astra-vs-neon-bianjing-rainbow-bridge.md">GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-blender-motion-vs-fable"><img src="assets/thumbs/astra-blender-motion-vs-fable.jpg" width="200" alt="Blender Motion Test vs Fable 5.2"></a><br><a href="comparisons/astra-blender-motion-vs-fable.md">Blender Motion Test vs Fable 5.2</a> · 👍 58</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cinematic-3d-scene-sol-vs-astra"><img src="assets/thumbs/cinematic-3d-scene-sol-vs-astra.jpg" width="200" alt="Cinematic 3D Scene: Sol vs Astra"></a><br><a href="comparisons/cinematic-3d-scene-sol-vs-astra.md">Cinematic 3D Scene: Sol vs Astra</a> · 👍 57</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-rubiks-cube-shatter"><img src="assets/thumbs/astra-rubiks-cube-shatter.jpg" width="200" alt="Rubik's Cube Shatter"></a><br><a href="comparisons/astra-rubiks-cube-shatter.md">Rubik's Cube Shatter</a> · 👍 56</td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship"><img src="assets/thumbs/minimax-m4-vs-gpt-6-2-astra-spaceship.jpg" width="200" alt="MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships"></a><br><a href="comparisons/minimax-m4-vs-gpt-6-2-astra-spaceship.md">MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships</a> · 👍 32</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-pelican-bicycle-sol-vs-astra"><img src="assets/thumbs/blender-pelican-bicycle-sol-vs-astra.jpg" width="200" alt="Blender Pelican on a Bicycle: Sol vs Astra"></a><br><a href="comparisons/blender-pelican-bicycle-sol-vs-astra.md">Blender Pelican on a Bicycle: Sol vs Astra</a> · 👍 53</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-rocket-scene-four-models"><img src="assets/thumbs/astra-rocket-scene-four-models.jpg" width="200" alt="Rocket Scene Across Four GPT Models"></a><br><a href="comparisons/astra-rocket-scene-four-models.md">Rocket Scene Across Four GPT Models</a> · 👍 52</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 14</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-baked-binaries-round-2"><img src="assets/thumbs/astra-baked-binaries-round-2.jpg" width="200" alt="Three.js Benchmark Round 2"></a><br><a href="comparisons/astra-baked-binaries-round-2.md">Three.js Benchmark Round 2</a> · 👍 29</td>
 </tr>
 </table>
 
 ## What gets in
 
-Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 

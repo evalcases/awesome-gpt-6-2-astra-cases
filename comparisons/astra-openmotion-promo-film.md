@@ -1,6 +1,6 @@
 # OpenMotion Promo Film
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-openmotion-promo-film
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-openmotion-promo-film
 
 A short motion-design promo film for OpenMotion, shown plain and with the OpenMotion skill in Codex.
 
@@ -13,9 +13,9 @@ A short motion-design promo film for OpenMotion, shown plain and with the OpenMo
 
 ## Side-by-side output
 
-[![OpenMotion Promo Film — watch on VibeBench](https://files.evalcases.com/cases/astra-openmotion-promo-film/video-1-poster-b68ada04b8dd.jpg)](https://www.evalcases.com/cases/astra-openmotion-promo-film)
+[![OpenMotion Promo Film — watch on EvalCases](https://files.evalcases.com/cases/astra-openmotion-promo-film/video-1-poster-b68ada04b8dd.jpg)](https://www.evalcases.com/cases/astra-openmotion-promo-film)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-openmotion-promo-film)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-openmotion-promo-film)
 
 ## What the author said
 
@@ -31,6 +31,6 @@ A short motion-design promo film for OpenMotion, shown plain and with the OpenMo
 > Which one would you pick? 🐎
 
 ---
-[Original post](https://x.com/Tuola0205/status/2123038739161325908) by @Tuola0205 · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-openmotion-promo-film)
+[Original post](https://x.com/Tuola0205/status/2123038739161325908) by @Tuola0205 · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-openmotion-promo-film)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._

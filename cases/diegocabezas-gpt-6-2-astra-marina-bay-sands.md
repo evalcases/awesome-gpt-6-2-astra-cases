@@ -1,6 +1,6 @@
 # GPT-6.2 Astra Marina Bay Sands Infinity-Pool Diorama
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands
 
 diegocabezas01 used GPT-6.2 Astra Ultra to build a photorealistic 3D diorama of the Marina Bay Sands rooftop infinity pool at dusk, as a floating cutaway block with an interactive orbit camera, all generated through code.
 
@@ -21,13 +21,13 @@ for water physics and sun reflection you can get inspiration from: https://t.co/
 
 ## Output
 
-[![GPT-6.2 Astra Marina Bay Sands Infinity-Pool Diorama — watch on VibeBench](https://files.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands/x-image-6802e19a1087.jpg)](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands)
+[![GPT-6.2 Astra Marina Bay Sands Infinity-Pool Diorama — watch on EvalCases](https://files.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands/x-image-6802e19a1087.jpg)](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands)
 
 **Note:** 作者写了 GPT-6.2-Astra Ultra 档位。
 
 ---
-[Original post](https://x.com/diegocabezas01/status/2129199610413388192) by @diegocabezas01 · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands)
+[Original post](https://x.com/diegocabezas01/status/2129199610413388192) by @diegocabezas01 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/diegocabezas-gpt-6-2-astra-marina-bay-sands)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-astra-cases/issues/new)._
