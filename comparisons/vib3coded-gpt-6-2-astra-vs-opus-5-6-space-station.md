@@ -9,7 +9,7 @@ vib3coded ran the same space-station task on GPT-6.2 Astra (28 minutes) and Clau
 | Models | [GPT-6.2 Astra](../README.md) vs [Claude Opus 5.6](https://www.evalcases.com/models/claude-opus-5-6) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 5.7k views · 91 likes · 13 reposts · 29 bookmarks · 29 replies (as of 2026-12-09) |
+| Original post | 5.9k views · 91 likes · 13 reposts · 30 bookmarks · 29 replies (as of 2026-12-11) |
 
 ## Side-by-side output
 
