@@ -9,7 +9,7 @@ Both models got the same prompt, “build a Spitfire.” Claude Fable 5.2 is on 
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.2 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 2.8k views · 73 likes · 16 reposts · 21 bookmarks · 21 replies (as of 2026-12-11) |
+| Original post | 2.8k views · 73 likes · 16 reposts · 21 bookmarks · 21 replies (as of 2026-12-12) |
 
 ## Prompt
 
