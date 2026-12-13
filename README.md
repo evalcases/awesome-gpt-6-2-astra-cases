@@ -5,7 +5,7 @@
 The best real-world GPT-6.2 Astra outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** OpenAI  
-**Released:** 2026-11-17  
+**Released:** 2026-11-16  
 **On EvalCases:** https://www.evalcases.com/models/gpt-6-2-astra
 
 ## Cases (22)
