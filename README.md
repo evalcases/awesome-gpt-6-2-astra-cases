@@ -67,7 +67,7 @@ GPT-6.2 Astra side by side with other models. Each comparison also appears in th
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-campfire-scene-three-models"><img src="assets/thumbs/astra-campfire-scene-three-models.jpg" width="200" alt="Campfire Scene Across Three Models"></a><br><a href="comparisons/astra-campfire-scene-three-models.md">Campfire Scene Across Three Models</a> · 👍 397</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yonkers-mech-stomps-new-york"><img src="assets/thumbs/yonkers-mech-stomps-new-york.jpg" width="200" alt="Yonkers Mech Stomps New York"></a><br><a href="comparisons/yonkers-mech-stomps-new-york.md">Yonkers Mech Stomps New York</a> · 👍 351</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="assets/thumbs/build-an-engine-four-models.jpg" width="200" alt="Build an Engine: Four-Model Comparison"></a><br><a href="comparisons/build-an-engine-four-models.md">Build an Engine: Four-Model Comparison</a> · 👍 120</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="assets/thumbs/build-an-engine-four-models.jpg" width="200" alt="Build an Engine: Four-Model Comparison"></a><br><a href="comparisons/build-an-engine-four-models.md">Build an Engine: Four-Model Comparison</a> · 👍 121</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-open-world-rpg"><img src="assets/thumbs/astra-open-world-rpg.jpg" width="200" alt="Open-World RPG"></a><br><a href="comparisons/astra-open-world-rpg.md">Open-World RPG</a> · 👍 221</td>
 </tr>
 <tr>
