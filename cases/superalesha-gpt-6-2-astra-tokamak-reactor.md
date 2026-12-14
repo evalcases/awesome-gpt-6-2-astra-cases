@@ -10,7 +10,7 @@
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | WebGL / WebGPU |
 | Author | [@superalesha](https://x.com/superalesha) |
-| Original post | 45k views · 461 likes · 50 reposts · 157 bookmarks · 53 replies (as of 2026-12-13) |
+| Original post | 45k views · 461 likes · 50 reposts · 157 bookmarks · 53 replies (as of 2026-12-14) |
 
 ## Output
 
