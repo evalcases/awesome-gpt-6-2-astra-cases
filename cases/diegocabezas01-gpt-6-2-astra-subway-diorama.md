@@ -9,7 +9,7 @@ diegocabezas01 asked GPT-6.2 Astra to build a cinematic, photorealistic 3D diora
 | Model | [GPT-6.2 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@diegocabezas01](https://x.com/diegocabezas01) |
-| Original post | 78k views · 1.6k likes · 107 reposts · 1.2k bookmarks · 57 replies (as of 2026-12-15) |
+| Original post | 78k views · 1.6k likes · 107 reposts · 1.2k bookmarks · 57 replies (as of 2026-12-16) |
 
 ## Prompt
 
