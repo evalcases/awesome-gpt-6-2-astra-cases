@@ -12,6 +12,12 @@ A 3D model built and animated inside Blender, decent overall but with a lot left
 | Author | [@AmirMushich](https://x.com/AmirMushich) |
 | Original post | 177k views · 694 likes · 27 reposts · 24 replies (as of 2026-12-07) |
 
+## Prompt
+
+```text
+Can you build be a model of the same hand in Blender and animate it on a similar render level/quality?
+```
+
 ## Output
 
 [![Blender Modelling and Motion Test — watch on EvalCases](https://files.evalcases.com/cases/astra-blender-modelling-motion-test/video-1-poster-5b3a5421c7b0.jpg)](https://www.evalcases.com/cases/astra-blender-modelling-motion-test)
